@@ -1,0 +1,10 @@
+{
+  "snapshot_utc": "2026-12-05T12:50:19.390623+00:00",
+  "snapshot_epoch_ns": 1796475019390622661,
+  "snapshot_monotonic_ns": 1401042514503,
+  "bytes": 24576,
+  "sha256": "6028aa98059b9fd3b8d52b69720ce46bb4a737e8db278c9a8ffcc175dded0160",
+  "integrity_check": "ok",
+  "task_count": 5,
+  "writes_paused": true
+}

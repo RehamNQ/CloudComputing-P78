@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "tenant_id": "B",
+    "title": "Prepare a price estimate",
+    "status": "open",
+    "created_at": "2026-12-05T12:38:46.415485+00:00"
+  },
+  {
+    "id": 2,
+    "tenant_id": "B",
+    "title": "Check repair order",
+    "status": "open",
+    "created_at": "2026-12-05T12:38:46.450109+00:00"
+  },
+  {
+    "id": 3,
+    "tenant_id": "B",
+    "title": "Order spare parts",
+    "status": "open",
+    "created_at": "2026-12-05T12:38:46.499990+00:00"
+  },
+  {
+    "id": 4,
+    "tenant_id": "B",
+    "title": "Pack customer order",
+    "status": "open",
+    "created_at": "2026-12-05T12:38:46.586528+00:00"
+  },
+  {
+    "id": 5,
+    "tenant_id": "B",
+    "title": "Send completion message",
+    "status": "open",
+    "created_at": "2026-12-05T12:38:46.687988+00:00"
+  },
+  {
+    "id": 6,
+    "tenant_id": "B",
+    "title": "Confirm service after recovery",
+    "status": "open",
+    "created_at": "2026-12-05T12:52:39.890400+00:00"
+  }
+]

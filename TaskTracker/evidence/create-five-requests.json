@@ -1,0 +1,127 @@
+[
+  {
+    "method": "GET",
+    "path": "/tasks",
+    "request_body": null,
+    "status": 200,
+    "response": []
+  },
+  {
+    "method": "POST",
+    "path": "/tasks",
+    "request_body": {
+      "title": "Prepare a price estimate"
+    },
+    "status": 201,
+    "response": {
+      "id": 1,
+      "tenant_id": "B",
+      "title": "Prepare a price estimate",
+      "status": "open",
+      "created_at": "2026-12-05T12:38:46.415485+00:00"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/tasks",
+    "request_body": {
+      "title": "Check repair order"
+    },
+    "status": 201,
+    "response": {
+      "id": 2,
+      "tenant_id": "B",
+      "title": "Check repair order",
+      "status": "open",
+      "created_at": "2026-12-05T12:38:46.450109+00:00"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/tasks",
+    "request_body": {
+      "title": "Order spare parts"
+    },
+    "status": 201,
+    "response": {
+      "id": 3,
+      "tenant_id": "B",
+      "title": "Order spare parts",
+      "status": "open",
+      "created_at": "2026-12-05T12:38:46.499990+00:00"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/tasks",
+    "request_body": {
+      "title": "Pack customer order"
+    },
+    "status": 201,
+    "response": {
+      "id": 4,
+      "tenant_id": "B",
+      "title": "Pack customer order",
+      "status": "open",
+      "created_at": "2026-12-05T12:38:46.586528+00:00"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/tasks",
+    "request_body": {
+      "title": "Send completion message"
+    },
+    "status": 201,
+    "response": {
+      "id": 5,
+      "tenant_id": "B",
+      "title": "Send completion message",
+      "status": "open",
+      "created_at": "2026-12-05T12:38:46.687988+00:00"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/tasks",
+    "request_body": null,
+    "status": 200,
+    "response": [
+      {
+        "id": 1,
+        "tenant_id": "B",
+        "title": "Prepare a price estimate",
+        "status": "open",
+        "created_at": "2026-12-05T12:38:46.415485+00:00"
+      },
+      {
+        "id": 2,
+        "tenant_id": "B",
+        "title": "Check repair order",
+        "status": "open",
+        "created_at": "2026-12-05T12:38:46.450109+00:00"
+      },
+      {
+        "id": 3,
+        "tenant_id": "B",
+        "title": "Order spare parts",
+        "status": "open",
+        "created_at": "2026-12-05T12:38:46.499990+00:00"
+      },
+      {
+        "id": 4,
+        "tenant_id": "B",
+        "title": "Pack customer order",
+        "status": "open",
+        "created_at": "2026-12-05T12:38:46.586528+00:00"
+      },
+      {
+        "id": 5,
+        "tenant_id": "B",
+        "title": "Send completion message",
+        "status": "open",
+        "created_at": "2026-12-05T12:38:46.687988+00:00"
+      }
+    ]
+  }
+]

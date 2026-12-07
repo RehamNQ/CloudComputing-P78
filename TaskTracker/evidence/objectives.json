@@ -1,0 +1,5 @@
+{
+  "rto_seconds": 600,
+  "rpo_seconds": 300,
+  "reason": "A small local task tracker can tolerate a short interruption and up to five minutes of recent changes."
+}

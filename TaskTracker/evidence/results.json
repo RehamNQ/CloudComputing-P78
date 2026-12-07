@@ -1,0 +1,39 @@
+{
+  "snapshot_utc": "2026-12-05T12:50:19.390623+00:00",
+  "failure_utc": "2026-12-05T12:52:08.038190+00:00",
+  "recovered_utc": "2026-12-05T12:52:39.923809+00:00",
+  "recovery_seconds": 31.885575,
+  "potential_data_loss_seconds": 108.647632,
+  "recovery_wall_seconds": 31.885619,
+  "loss_window_wall_seconds": 108.647567,
+  "rto_target_seconds": 600,
+  "rpo_target_seconds": 300,
+  "rto_met": true,
+  "rpo_met": true,
+  "restored_records": 5,
+  "lost_records": 2,
+  "lost_tasks": [
+    {
+      "id": 6,
+      "tenant_id": "B",
+      "title": "Confirm customer delivery",
+      "status": "open",
+      "created_at": "2026-12-05T12:50:23.238658+00:00"
+    },
+    {
+      "id": 7,
+      "tenant_id": "B",
+      "title": "Send final invoice",
+      "status": "open",
+      "created_at": "2026-12-05T12:50:23.272197+00:00"
+    }
+  ],
+  "new_task": {
+    "id": 6,
+    "tenant_id": "B",
+    "title": "Confirm service after recovery",
+    "status": "open",
+    "created_at": "2026-12-05T12:52:39.890400+00:00"
+  },
+  "notes": "Recovery includes empty-volume checks and screenshot pauses, and ends only after the new task is created and read successfully. IDs can be reused after restoring the old SQLite sequence; lost tasks were checked absent before the new insert."
+}

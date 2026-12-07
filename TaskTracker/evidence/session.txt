@@ -1,0 +1,59 @@
+Creating a consistent backup with the application stopped...
+
+BACKUP VERIFIED
+Snapshot UTC: 2026-12-05T12:50:19.390623+00:00
+Backup: /home/student/CloudComputing-P78/backups/tasktracker.sqlite
+Bytes: 24576 | SQLite integrity_check: ok
+SHA-256: 6028aa98059b9fd3b8d52b69720ce46bb4a737e8db278c9a8ffcc175dded0160
+
+PRACTICAL 7: SEVEN RECORDS BEFORE FAILURE
+Tenant B | Plus plan | GET /tasks: HTTP 200
+ID    STATUS       TITLE
+1     open         Prepare a price estimate
+2     open         Check repair order
+3     open         Order spare parts
+4     open         Pack customer order
+5     open         Send completion message
+6     open         Confirm customer delivery
+7     open         Send final invoice
+Count: 7
+
+SAVE SCREENSHOT: P78_02_Backup_and_seven_records.png
+Then press Enter to start the simulated failure: 
+PRACTICAL 8: WORKING DATA STORE LOST
+Failure started UTC: 2026-12-05T12:52:08.038190+00:00
+Original P78 volume removed; backup file still present and checksum unchanged.
+New clean volume | Tenant B | GET /tasks: HTTP 200 []
+All seven previous IDs: HTTP 404. Count: 0
+
+SAVE SCREENSHOT: P78_03_Empty_volume_after_failure.png
+Then press Enter to restore the backup: 
+PRACTICAL 8: FIVE ORIGINAL RECORDS RESTORED
+Tenant B | Plus plan | GET /tasks: HTTP 200
+ID    STATUS       TITLE
+1     open         Prepare a price estimate
+2     open         Check repair order
+3     open         Order spare parts
+4     open         Pack customer order
+5     open         Send completion message
+Count: 5
+Verified: IDs, owners, titles, statuses and creation times match the originals.
+Both post-backup tasks are absent (HTTP 404 before the new write):
+  ID 6: Confirm customer delivery
+  ID 7: Send final invoice
+
+SAVE SCREENSHOT: P78_04_Five_records_restored.png
+Then press Enter to create and read a new task: 
+PRACTICAL 8: RECOVERED SERVICE ACCEPTS NEW DATA
+POST /tasks: HTTP 201 | GET new task: HTTP 200
+New task ID 6: Confirm service after recovery
+Final count: 6 | Original records restored: 5 | Actual records lost: 2
+Snapshot UTC: 2026-12-05T12:50:19.390623+00:00
+Failure UTC:  2026-12-05T12:52:08.038190+00:00
+Recovered UTC: 2026-12-05T12:52:39.923809+00:00
+Recovery time: 31.886 seconds | RTO <= 600: True
+Data loss window: 108.648 seconds | RPO <= 300: True
+All API responses and calculations saved in evidence/.
+
+SAVE SCREENSHOT: P78_05_New_record_and_timings.png
+Experiment finished. Do not rerun it; keep the backup and evidence.
